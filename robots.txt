@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://valentine-yes-no.vercel.app/sitemap.xml
